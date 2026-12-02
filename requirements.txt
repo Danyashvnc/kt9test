@@ -1,0 +1,7 @@
+python-dotenv[cli]==1.2.3
+click==8.4.2
+pytest==9.2.0
+pytest-cov==7.1.0
+coverage==7.17.3
+allure-pytest==2.16.2
+allure-python-commons==2.16.2
